@@ -127,7 +127,6 @@ pytest
 
 See `CHANGELOG.md` for the full history of bugs found and fixed during development.
 
-## Contributors
+## Contributor
 
 - Rohan Vinod Nimkar
-- Kshitij Gajananrao Raghatate
